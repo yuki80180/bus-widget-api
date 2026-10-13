@@ -107,21 +107,42 @@ class ArrivalDataTests(unittest.TestCase):
         with closing(sqlite3.connect(self.db)) as conn, conn:
             self.assertNotIn("arrival_time", [r[1] for r in conn.execute("PRAGMA table_info(bus_schedule)")])
 
-    def test_production_evidence_integrity_and_unchanged_departures(self):
+    def test_production_evidence_integrity_and_official_october_timetable(self):
         data = json.loads((ROOT / "schedule.json").read_text(encoding="utf-8-sig"))
         evidence = json.loads((ROOT / "monitor/arrival_time_evidence.json").read_text(encoding="utf-8"))
         result = audit.audit(data, ROOT / "bus.db", evidence)
         self.assertEqual(result["errors"], [])
-        self.assertEqual((result["total"], result["arrival_time_present"], result["arrival_time_null"]), (214, 207, 7))
+        self.assertEqual((result["total"], result["arrival_time_present"], result["arrival_time_null"]), (214, 214, 0))
         self.assertEqual(result["overnight_buses"], [])
         self.assertEqual(sum(c["ambiguous"] for c in result["summary"].values()), 0)
-        projection = {r: {d: [{k: v for k, v in b.items() if k != "arrival_time"} for b in rows]
-                          for d, rows in days.items()} for r, days in data.items()}
-        digest = lambda value: hashlib.sha256(generator.canonical_json(value).encode()).hexdigest()
-        self.assertEqual(digest(projection), evidence["baseline_departures_sha256"])
+        expected = {"to_uni/weekday": 54, "to_uni/weekend": 35,
+                    "to_station/weekday": 51, "to_station/weekend": 32,
+                    "to_nakahashi/weekday": 24, "to_nakahashi/weekend": 18}
+        self.assertEqual({key: counts["total"] for key, counts in result["summary"].items()}, expected)
+        self.assertTrue(all(counts["confirmed"] == counts["total"] for counts in result["summary"].values()))
+        self.assertEqual(len(evidence["sources"]), 9)
+        self.assertEqual(sum(len(source["rows"]) for source in evidence["sources"].values()), 299)
+        self.assertEqual(sum(len(source["pages"]) for source in evidence["sources"].values()), 64)
+        for source in evidence["sources"].values():
+            self.assertEqual(source["diaseq"], "139,20261001")
+            self.assertEqual(source["request"]["diaseq"], source["diaseq"])
+            self.assertEqual(source["retrieved_on"], "2026-10-09")
+            for page in source["pages"]:
+                self.assertRegex(page["sha256"], r"^[a-f0-9]{64}$")
+                path = ROOT / page["file"]
+                # Saved raw is optional in fresh checkouts; when present it must match.
+                if path.is_file():
+                    self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), page["sha256"])
+        manifest = evidence["source_manifest"]
+        self.assertEqual(manifest["file_count"], 327)
+        self.assertRegex(manifest["sha256"], r"^[a-f0-9]{64}$")
+        manifest_path = ROOT / manifest["file"]
+        if manifest_path.is_file():
+            self.assertEqual(hashlib.sha256(manifest_path.read_bytes()).hexdigest(), manifest["sha256"])
         with closing(sqlite3.connect(ROOT / "bus.db")) as conn:
             rows = conn.execute("SELECT id,direction,day_type,time,line,stop FROM bus_schedule ORDER BY id").fetchall()
-        self.assertEqual(digest(rows), evidence["baseline_db_rows_sha256"])
+        self.assertEqual(len(rows), 214)
+        self.assertEqual(len({row[0] for row in rows}), 214)
 
     def test_evidence_ambiguous_and_weekend_disagreement_are_null(self):
         row = {"depart_time": "08:00", "arrive_time": "08:34", "line": "39", "arrive_pole": "A",

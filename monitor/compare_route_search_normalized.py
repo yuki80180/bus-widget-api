@@ -66,6 +66,20 @@ def normalize_line_for_compare(line: str | None) -> str | None:
     return stripped
 
 
+def is_monitored_station_line49(route: str, day_type: str | None, record: Bus) -> bool:
+    """Include the confirmed weekday KIT B -> Kanazawa service scope.
+
+    Times are not part of the scope so later departure/arrival revisions remain
+    visible. A mixed line such as 49/39 retains the existing exclusion policy.
+    """
+    return (
+        route == "to_station"
+        and day_type == "weekday"
+        and record.get("stop") == "B"
+        and normalize_line_for_compare(record.get("line")) == "49"
+    )
+
+
 def normalize_bus(record: dict[str, object]) -> Bus:
     arrival = record.get("arrival_time", record.get("arrive_time"))
     if arrival is not None and (not isinstance(arrival, str) or not re.fullmatch(
@@ -150,6 +164,7 @@ def filter_excluded_records(records: list[Bus], route: str, day_type: str) -> li
         record
         for record in records
         if normalize_line_for_compare(record["line"]) not in excluded_lines
+        or is_monitored_station_line49(route, day_type, record)
     ]
 
 

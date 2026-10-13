@@ -1,4 +1,27 @@
-# 到着時刻の根拠と仕様（2026-09-25）
+# 到着時刻の根拠と仕様
+
+## 現行データ（2026-10-01改正、開発ブランチで2026-10-13検証）
+
+正式previewの削除7件・追加7件だけを反映し、未変更207便の全項目と相対順序を保持した。全214便の到着が公式確認済みでnullは0件。本番反映は未実施で、実機確認と別途の明示許可を要する。
+
+| direction | weekday | weekend | arrival_time null |
+|---|---:|---:|---:|
+| to_uni | 54 | 35 | 0 |
+| to_station | 51 | 32 | 0 |
+| to_nakahashi | 24 | 18 | 0 |
+| 合計 | 129 | 85 | 0 |
+
+2026-10-09保存済みraw `monitor/generated/october-recheck-20261009/raw_0700/`（`diaseq=139,20261001`）を再利用し、公式サイトの再取得は行っていない。3方向×平日・土曜・日祝の9条件、64ページ、299行を既存extract/normalize関数で再検証し、土曜と日祝の85便は全項目一致した。[arrival_time_evidence.json](arrival_time_evidence.json) は現行検索条件、取得日、改正日、raw SHA-256、全公式行へ更新した。旧evidenceは `monitor/generated/october-update-20261013/arrival_time_evidence.before.json` に保存した。
+
+正式previewは `monitor/generated/october-approval-preview-20261012-1528/preview/20050a2e844e127c986499485b922ca35f122b0be426da7a3499238cd252d348/`。pending14は本番承認ではない。既存システムにapply runnerや承認保存機構はなく、今回のユーザーによる開発ブランチ限定許可に基づき、再検証済み候補をbyte単位でscheduleへコピーした。proposalのstatusは変更していない。
+
+旧null7便は独立した削除で除去し、新便には公式到着値を保存した。同一運行の時刻移動と推定していない。49系統は方向別に区別し、`to_station / weekday / B / 純49` のみ除外の例外とする。対象便は07:25発・08:15着だが、将来の改正を検出できるよう時刻を例外条件に固定しない。混合表記49/39や他の除外範囲は維持する。
+
+発車集合が変わるためarrival-only移行は使用できず、正規の `python init_db.py` でDBを再生成した。IDは既存仕様どおりschedule配列順で1〜214に再採番される。APIにはIDを公開しない。`python monitor/audit_arrival_times.py` と関連テストで現行公式214便との全項目一致、6区分の件数、到着null0、DB制約・ID一意性・再生成の安全性を確認する。今回のローカル検証証跡は `monitor/generated/october-update-20261013/` に保存する。
+
+## 初回導入時の記録（2026-09-25）
+
+以下は初回導入の履歴。207確認済み・null7、旧ダイヤID、ID保持移行、旧monitor差分などの数値は当時の状態であり、現行データは上記を参照する。
 
 `arrival_time` は公式検索結果で確認できた `HH:MM` または `null`。平均所要時間・固定加算・系統番号だけ・前後便からの推測は使わない。`time` は従来の発車時刻であり、今回の導入では既存214便のtime/line/stop/direction/day_type、並び順、DBのIDを変更していない。
 

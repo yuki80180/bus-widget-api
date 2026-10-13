@@ -50,7 +50,7 @@ python -m unittest discover -s tests -v
 - `buses[].arrival_time`（公式確認済みの `HH:MM`、未確認は `null`）
 - `next_service`（本日の運行終了時のみ。次の運行日・日種別・始発情報）
 
-`arrival_time` は `/api/next_bus`、`/api/timetable`、`next_service.bus` 共通です。`time` は発車時刻のままです。到着先は `to_uni` がKITのA/C停留所、`to_station` が金沢駅東口降車場、`to_nakahashi` が中橋です。平均所要時間や系統番号だけによる推測は使用しません。2026-09-25確認時点で214便中207便が確認済み、7便はnullです。根拠・未確認便・検証手順は [到着時刻データの記録](monitor/ARRIVAL_TIMES.md) に記載しています。
+`arrival_time` は `/api/next_bus`、`/api/timetable`、`next_service.bus` 共通です。`time` は発車時刻のままです。到着先は `to_uni` がKITのA/C停留所、`to_station` が金沢駅東口降車場、`to_nakahashi` が中橋です。平均所要時間や系統番号だけによる推測は使用しません。2026-10-01改正ダイヤの214便すべてに公式到着時刻を保存しています。根拠と検証手順は [到着時刻データの記録](monitor/ARRIVAL_TIMES.md) に記載しています。
 
 ヘルスチェックは `GET /healthz` です。
 
@@ -73,3 +73,11 @@ Service Workerとオフラインキャッシュは現時点では使用しませ
 時刻表monitor、route search比較、レビュー候補、自動実行、Discord通知の詳細は [monitor/README.md](monitor/README.md) を参照してください。Web/PWAはmonitorの入力ファイルや実行処理を変更しません。
 
 到着時刻のoffline監査は `python monitor/audit_arrival_times.py`、Scriptable互換検証は `node tests/test_scriptable_compat.cjs` で実行できます。ブラウザ検証はローカルFlask起動後、PlaywrightとChromeを用意して `node tests/test_web_arrivals.cjs` を実行します（`BUS_BASE_URL`・`CHROME_PATH`で変更可能）。Playwrightは開発テストのみで、アプリのPython依存には追加していません。
+
+10月改正の追加7便・運行日切替・翌始発を、更新済みローカルDBの実APIレスポンスでWeb/Scriptableへ渡す回帰は以下で実行します。先に通常のローカル開発手順でDBとFlaskを用意し、NodeからPlaywrightを読み込める環境を使用してください。fixture helperはDBを読み取り専用で開き、Git管理外のJSONだけを生成するため、過去のrawや監査成果物は不要です。ScriptableはAPI stubによる互換検証で、iPhoneでの描画・PWAインストール確認は別途必要です。
+
+```powershell
+python tests/build_october_client_fixtures.py
+$env:BUS_BASE_URL = "http://127.0.0.1:5000"
+node tests/test_october_clients.cjs
+```

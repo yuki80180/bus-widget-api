@@ -10,6 +10,11 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .compare_route_search_normalized import is_monitored_station_line49
+else:
+    from compare_route_search_normalized import is_monitored_station_line49
+
 ROOT_DIR = Path(__file__).resolve().parents[1]
 DEFAULT_OLD = ROOT_DIR / "schedule.json"
 DEFAULT_NEW = Path(__file__).with_name("new_schedule.json")
@@ -51,7 +56,9 @@ def line_has_number(line: str, number: str) -> bool:
     return re.search(rf"(?<!\d){re.escape(number)}(?!\d)", line) is not None
 
 
-def is_excluded_bus(route: str, bus: Bus) -> bool:
+def is_excluded_bus(route: str, bus: Bus, *, day_type: str | None = None) -> bool:
+    if is_monitored_station_line49(route, day_type, bus):
+        return False
     excluded_numbers = EXCLUDED_LINE_NUMBERS_BY_ROUTE.get(route, set())
     line = bus.get("line", "")
     return any(line_has_number(line, number) for number in excluded_numbers)
@@ -62,11 +69,15 @@ def has_excluded_line(route: str, lines: list[str]) -> bool:
     return any(line_has_number(line, number) for line in lines for number in excluded_numbers)
 
 
-def filter_excluded_buses(route: str, items: list[Bus]) -> list[Bus]:
-    return [item for item in items if not is_excluded_bus(route, item)]
+def filter_excluded_buses(
+    route: str, items: list[Bus], *, day_type: str | None = None
+) -> list[Bus]:
+    return [item for item in items if not is_excluded_bus(route, item, day_type=day_type)]
 
 
-def compare_target_day(route: str, old_items: list[Bus], new_items: list[Bus]) -> dict[str, Any] | None:
+def compare_target_day(
+    route: str, old_items: list[Bus], new_items: list[Bus], *, day_type: str | None = None
+) -> dict[str, Any] | None:
     old_groups = group_by_time_stop(old_items)
     new_groups = group_by_time_stop(new_items)
     old_keys = set(old_groups)
@@ -80,7 +91,10 @@ def compare_target_day(route: str, old_items: list[Bus], new_items: list[Bus]) -
     for key in common_keys:
         old_lines = line_values(old_groups[key])
         new_lines = line_values(new_groups[key])
-        if old_lines == new_lines or has_excluded_line(route, old_lines + new_lines):
+        if old_lines == new_lines or any(
+            is_excluded_bus(route, bus, day_type=day_type)
+            for bus in old_groups[key] + new_groups[key]
+        ):
             continue
         time, stop = key
         line_differences.append(
@@ -97,10 +111,12 @@ def compare_target_day(route: str, old_items: list[Bus], new_items: list[Bus]) -
     added = filter_excluded_buses(
         route,
         [bus for key in added_keys for bus in sorted_buses(new_groups[key])],
+        day_type=day_type,
     )
     removed = filter_excluded_buses(
         route,
         [bus for key in removed_keys for bus in sorted_buses(old_groups[key])],
+        day_type=day_type,
     )
 
     if not added and not removed and not line_differences:
@@ -164,7 +180,7 @@ def compare(old: Schedule, new: Schedule) -> dict[str, Any]:
         for day in day_names:
             old_items = old.get(route, {}).get(day, [])
             new_items = new.get(route, {}).get(day, [])
-            day_diff = compare_target_day(route, old_items, new_items)
+            day_diff = compare_target_day(route, old_items, new_items, day_type=day)
             if day_diff is None:
                 continue
             result["changed"] = True
@@ -193,8 +209,8 @@ def build_update_candidates(diff: dict[str, Any]) -> dict[str, Any]:
         route_diff = diff.get("routes", {}).get(route, {})
         route_candidates: dict[str, Any] = {}
         for day, day_diff in route_diff.items():
-            added = filter_excluded_buses(route, day_diff.get("added", []))
-            removed = filter_excluded_buses(route, day_diff.get("removed", []))
+            added = filter_excluded_buses(route, day_diff.get("added", []), day_type=day)
+            removed = filter_excluded_buses(route, day_diff.get("removed", []), day_type=day)
             if not added and not removed:
                 continue
             route_candidates[day] = {
