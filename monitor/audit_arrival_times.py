@@ -97,7 +97,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--schedule", type=Path, default=ROOT / "schedule.json")
     parser.add_argument("--db", type=Path, default=ROOT / "bus.db")
-    parser.add_argument("--evidence", type=Path, default=Path(__file__).with_name("arrival_time_evidence.json"))
+    parser.add_argument("--evidence", type=Path, default=Path(__file__).with_name("arrival_time_evidence_20261231.json"))
     args = parser.parse_args()
     report = audit(json.loads(args.schedule.read_text(encoding="utf-8-sig")), args.db,
                    json.loads(args.evidence.read_text(encoding="utf-8")))

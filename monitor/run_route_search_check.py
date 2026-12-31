@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -16,6 +17,60 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MONITOR_DIR = Path(__file__).resolve().parent
 DIFF_PATH = MONITOR_DIR / "debug" / "route_search_compare.json"
+
+try:
+    from .convert_route_search_extracted import ROUTE_MAP, confirmed_arrival
+    from .extract_route_search_debug import extract_file, INPUT_PATTERN, parse_filename
+    from .research_route_search import SEARCH_CASES
+except ImportError:
+    from convert_route_search_extracted import ROUTE_MAP, confirmed_arrival
+    from extract_route_search_debug import extract_file, INPUT_PATTERN, parse_filename
+    from research_route_search import SEARCH_CASES
+
+
+def validate_fresh_capture(debug_dir: Path) -> None:
+    """Fail closed rather than reporting removals from partial or stale pages."""
+    summary = json.loads((debug_dir / "00_route_search_summary.json").read_text(encoding="utf-8"))
+    cases = summary["cases"]
+    expected_keys = {case.key for case in SEARCH_CASES}
+    if len(cases) != len(expected_keys) or {case["key"] for case in cases} != expected_keys:
+        raise ValueError("missing or duplicate route search cases")
+    observed = set()
+    for case in cases:
+        next_start, total = 1, None
+        route = ROUTE_MAP[case["key"]]["route"]
+        seen_trips = set()
+        if case.get("pagination_stop_reason") == "page_fetch_failed":
+            raise ValueError(f'{case["key"]}: page fetch failed')
+        if not case["pages"]:
+            raise ValueError(f'{case["key"]}: no result pages')
+        for index, page in enumerate(case["pages"], 1):
+            record = page.get("result_range") or {}
+            start, end, current_total = (record.get(k) for k in ("start", "end", "total"))
+            path = Path(page["response_file"]).resolve()
+            if (page.get("page_index") != index or not page.get("advanced")
+                    or any(type(v) is not int for v in (start, end, current_total))
+                    or start != next_start or not start <= end <= current_total
+                    or (total is not None and current_total != total)
+                    or path.parent != debug_dir.resolve() or path in observed
+                    or parse_filename(path) != (case["key"], index)):
+                raise ValueError(f'{case["key"]}: invalid or incomplete page range')
+            rows = extract_file(path)
+            if len(rows) != end - start + 1:
+                raise ValueError(f'{case["key"]}: parser count does not match official range')
+            for row in rows:
+                pole = row.get("arrive_pole" if route == "to_uni" else "depart_pole")
+                trip = (row.get("depart_time"), row.get("line"), pole)
+                if (not re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", trip[0] or "")
+                        or not trip[1] or not confirmed_arrival(row, route) or trip in seen_trips):
+                    raise ValueError(f'{case["key"]}: invalid or duplicate official trip on page {index}')
+                seen_trips.add(trip)
+            total, next_start = current_total, end + 1
+            observed.add(path)
+        if total is None or next_start != total + 1:
+            raise ValueError(f'{case["key"]}: incomplete official result set')
+    if observed != {p.resolve() for p in debug_dir.glob(INPUT_PATTERN)}:
+        raise ValueError("unlisted/stale route search response pages")
 
 
 def script_path(name: str) -> str:
@@ -33,7 +88,14 @@ def run_pipeline(*, skip_fetch: bool) -> int:
     steps: list[list[str]] = []
 
     if not skip_fetch:
-        steps.append([sys.executable, script_path("research_route_search.py")])
+        code = run_step([sys.executable, script_path("research_route_search.py")])
+        if code:
+            return code
+        try:
+            validate_fresh_capture(MONITOR_DIR / "debug")
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            print(f"ERROR: incomplete official timetable capture: {exc}", file=sys.stderr)
+            return 1
 
     steps.extend(
         [

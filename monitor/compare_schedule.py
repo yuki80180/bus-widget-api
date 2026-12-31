@@ -262,6 +262,8 @@ def main() -> int:
     parser.add_argument("--new", type=Path, default=DEFAULT_NEW)
     parser.add_argument("-o", "--output", type=Path, default=DEFAULT_DIFF)
     parser.add_argument("--candidates-output", type=Path, default=DEFAULT_UPDATE_CANDIDATES)
+    parser.add_argument("--exit-zero-on-diff", action="store_true",
+                        help="Return zero on a successful comparison, even if differences exist.")
     args = parser.parse_args()
 
     old_schedule = load_json(args.old)
@@ -279,7 +281,7 @@ def main() -> int:
     print_summary(diff, update_candidates)
     print(f"Saved {args.output}")
     print(f"Saved {args.candidates_output}")
-    return 1 if diff["changed"] else 0
+    return 1 if diff["changed"] and not args.exit_zero_on_diff else 0
 
 
 if __name__ == "__main__":

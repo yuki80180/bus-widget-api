@@ -19,8 +19,7 @@ class StepError(RuntimeError):
     pass
 
 
-def run_step(label: str, command: list[str], *, allow_codes: set[int] | None = None) -> int:
-    allowed = allow_codes or {0}
+def run_step(label: str, command: list[str]) -> int:
     print(f"\n== {label} ==")
     try:
         result = subprocess.run(
@@ -38,7 +37,7 @@ def run_step(label: str, command: list[str], *, allow_codes: set[int] | None = N
     if result.stderr:
         print(result.stderr.rstrip(), file=sys.stderr)
 
-    if result.returncode not in allowed:
+    if result.returncode != 0:
         raise StepError(f"{label} failed with exit code {result.returncode}.")
     return result.returncode
 
@@ -71,9 +70,8 @@ def main() -> int:
 
     try:
         run_step("Fetch schedule", [python, str(FETCH_SCRIPT)])
-        # compare_schedule.py returns 1 when differences exist. That is a normal
-        # monitor result, not a runner failure.
-        run_step("Compare schedule", [python, str(COMPARE_SCRIPT)], allow_codes={0, 1})
+        # An uncaught comparison exception also exits 1. Never read old candidates on failure.
+        run_step("Compare schedule", [python, str(COMPARE_SCRIPT), "--exit-zero-on-diff"])
         run_step("Print update candidates", [python, str(PRINT_SCRIPT)])
         print_candidate_summary(load_update_candidates())
     except StepError as exc:

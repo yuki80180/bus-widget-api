@@ -225,6 +225,19 @@
       "status": "confirmed",
       "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
       "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=77a9fea418f1c83b6520953867d3b6f027439ef7e3f9d4b628bd40f3ca46539f; before=null; after={\"arrival_time\":\"21:56\",\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"21:31\"}; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_station",
+      "day_type": "weekday",
+      "type": "added",
+      "key": {
+        "time": "07:18",
+        "line_normalized": "33",
+        "stop": "D"
+      },
+      "status": "needs_review",
+      "source": "hokutetsu_route_search_20261231",
+      "reviewed_note": "公式検索で07:18発・07:51着（33系統、D、学期休み期間のみ運行）を確認。運行日が特定できるまで通常平日に追加しない。"
     }
   ]
 }

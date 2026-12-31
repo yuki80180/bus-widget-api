@@ -49,12 +49,12 @@
       { "time": "18:56", "arrival_time": "19:24", "line": "(33) 寺地・四十万行", "stop": "C" },
       { "time": "19:16", "arrival_time": "19:43", "line": "(33) 四十万", "stop": "C" },
       { "time": "19:26", "arrival_time": "19:56", "line": "(39) 泉野", "stop": "A" },
-      { "time": "19:46", "arrival_time": "20:13", "line": "(33) 寺地・四十万行", "stop": "C" },
+      { "time": "19:46", "arrival_time": "20:13", "line": "(33) 寺地・南部車庫行", "stop": "C" },
       { "time": "19:56", "arrival_time": "20:26", "line": "(39) 泉野", "stop": "A" },
-      { "time": "20:21", "arrival_time": "20:47", "line": "(33) 寺地・四十万行", "stop": "C" },
+      { "time": "20:21", "arrival_time": "20:47", "line": "(33) 寺地・山島台四丁目行", "stop": "C" },
       { "time": "20:41", "arrival_time": "21:11", "line": "(39) 泉野", "stop": "A" },
-      { "time": "21:31", "arrival_time": "21:56", "line": "(33) 寺地・四十万行", "stop": "C" },
-      { "time": "22:11", "arrival_time": "22:36", "line": "(33) 寺地・四十万行", "stop": "C" }
+      { "time": "21:31", "arrival_time": "21:56", "line": "(33) 寺地・南部車庫行", "stop": "C" },
+      { "time": "22:11", "arrival_time": "22:36", "line": "(33) 寺地・南部車庫行", "stop": "C" }
     ],
     "weekend": [
       { "time": "07:46", "arrival_time": "08:20", "line": "(39) 泉野", "stop": "A" },

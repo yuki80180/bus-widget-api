@@ -7,13 +7,17 @@ import html
 import json
 import re
 import sys
-import warnings
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Iterable
 from urllib.parse import urlencode
 from urllib.request import Request, build_opener
+
+if __package__:
+    from .official_http import read_official_text
+else:
+    from official_http import read_official_text
 
 BASE_URL = "https://arj.hokutetsu.co.jp/timetable"
 STOP_NAME = "金沢工業大学"
@@ -55,15 +59,14 @@ class HokutetsuClient:
                 "Content-Type": "application/x-www-form-urlencoded",
             },
         )
-        with self.opener.open(request, timeout=30) as response:
-            charset = response.headers.get_content_charset() or "utf-8"
-            return response.read().decode(charset, errors="replace")
+        return read_official_text(self.opener, request)
 
 
 class TimetableParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.in_table = False
+        self.found_table = False
         self.in_row = False
         self.current_row_class = ""
         self.current_cell = -1
@@ -75,6 +78,7 @@ class TimetableParser(HTMLParser):
         tag = tag.lower()
         if tag == "table" and attrs_dict.get("id") == "busstop":
             self.in_table = True
+            self.found_table = True
             return
         if not self.in_table:
             return
@@ -186,11 +190,42 @@ def fetch_destination_options(
     lines = [line for line in response.splitlines() if line.strip()]
     if not lines:
         raise RuntimeError(f"No destination data for pole {pole}, weekday {weekday}")
+    tjhseq = lines[0].strip()
     labels: dict[str, str] = {}
     for line in lines[1:]:
-        checkdata, _, label = line.partition(",")
+        checkdata, separator, label = line.partition(",")
+        checkdata = checkdata.strip()
+        if not separator or not checkdata.isascii() or not checkdata.isdigit() or not label.strip() or checkdata in labels:
+            raise RuntimeError(f"Invalid destination option for pole {pole}, weekday {weekday}")
         labels[checkdata] = format_line_label(label)
-    return lines[0].strip(), labels
+    if not tjhseq.isascii() or not tjhseq.isdigit() or not labels:
+        raise RuntimeError(f"Invalid destination options for pole {pole}, weekday {weekday}")
+    return tjhseq, labels
+
+
+def select_official_checkdata(
+    route_name: str, source: Source, weekday: str, labels: dict[str, str]
+) -> tuple[str, ...]:
+    """Never submit a code absent from the official option list.
+
+    Only the existing investigation-only route can continue with a subset.
+    A missing code on an update-target route may instead be a mapping change:
+    stop for review instead of misreporting removals.
+    """
+    selected = tuple(code for code in source.checkdata if code in labels)
+    missing = sorted(set(source.checkdata) - set(selected))
+    if not selected or (missing and route_name != "to_uni"):
+        raise RuntimeError(
+            f"Official destination options changed for {route_name}/{source.stop}, "
+            f"weekday {weekday}: missing {','.join(missing)}; manual review required"
+        )
+    if missing:
+        print(
+            f"Investigation-only {route_name}/{source.stop}, weekday {weekday}: "
+            f"excluded unavailable official option(s) {','.join(missing)}",
+            file=sys.stderr, flush=True,
+        )
+    return selected
 
 
 def format_line_label(raw_label: str) -> str:
@@ -233,20 +268,25 @@ def fetch_timetable(
 
     parser = TimetableParser()
     parser.feed(client.post_text("busstop_timetable.php", body))
+    parser.close()
+    if not parser.found_table:
+        raise RuntimeError(f"Missing timetable table for pole {pole}, weekday {weekday}")
+    if parser.in_table:
+        raise RuntimeError(f"Truncated timetable table for pole {pole}, weekday {weekday}")
 
     buses = []
     for hour, check, minute in parser.rows:
-        if check not in selected or not minute:
+        if check not in selected:
             continue
         time = format_time(hour, minute)
         if time is None:
-            warnings.warn(
-                f"Skipped invalid timetable value: pole={pole}, weekday={weekday}, "
-                f"checkdata={check}, hour={hour!r}, minute={minute!r}",
-                RuntimeWarning,
+            raise RuntimeError(
+                f"Invalid timetable row for pole {pole}, weekday {weekday}, "
+                f"checkdata {check}; manual review required"
             )
-            continue
         buses.append({"time": time, "line": labels.get(check, check), "stop": pole})
+    if not buses:
+        raise RuntimeError(f"No selected departures for pole {pole}, weekday {weekday}; manual review required")
     return sorted(buses, key=lambda item: item["time"])
 
 
@@ -269,6 +309,7 @@ def fetch_schedule() -> dict[str, dict[str, list[dict[str, str]]]]:
                     pole=source.stop,
                     weekday=weekday,
                 )
+                selected = select_official_checkdata(route_name, source, weekday, labels)
                 merged.extend(
                     fetch_timetable(
                         client,
@@ -276,11 +317,13 @@ def fetch_schedule() -> dict[str, dict[str, list[dict[str, str]]]]:
                         teicd=teicd,
                         pole=source.stop,
                         weekday=weekday,
-                        checkdata=source.checkdata,
+                        checkdata=selected,
                         labels=labels,
                         tjhseq=tjhseq,
                     )
                 )
+            if not merged:
+                raise RuntimeError(f"No timetable rows for {route_name}/{day_name}; manual review required")
             schedule[route_name][day_name] = sorted(merged, key=lambda item: item["time"])
     return schedule
 

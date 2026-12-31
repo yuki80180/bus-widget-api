@@ -2,12 +2,15 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
+from http.client import HTTPException
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -152,7 +155,15 @@ def read_previous_fingerprint(path: Path = STATE_PATH) -> str | None:
 
 def save_fingerprint(fingerprint: str, path: Path = STATE_PATH) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(fingerprint + "\n", encoding="utf-8")
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as file:
+            temporary = Path(file.name)
+            file.write(fingerprint + "\n")
+        temporary.replace(path)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 
 def build_run_url() -> str:
@@ -193,31 +204,60 @@ def build_discord_message(status: dict[str, Any]) -> str:
     )
 
 
+def build_failure_message(stage: str) -> str:
+    """Failure alert, explicitly distinct from a timetable-change candidate."""
+    return "\n".join(
+        [
+            "【バス時刻表監視エラー】",
+            "",
+            f"処理: {stage}",
+            "公式情報の取得・比較または結果の検証が完了しませんでした。",
+            "時刻表の変更有無は判定できていません。",
+            "差分通知・schedule.json / bus.db の自動更新は行っていません。",
+            "前回の差分fingerprintは変更していません。実行ログを確認してください。",
+            "",
+            "GitHub Actions:",
+            build_run_url(),
+        ]
+    )
+
+
 def send_discord_notification(message: str) -> None:
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
     if not webhook_url:
         raise MonitorError("DISCORD_WEBHOOK_URL is not set; Discord notification was not sent")
 
     body = json.dumps({"content": message}, ensure_ascii=False).encode("utf-8")
-    request = Request(
-        webhook_url,
-        data=body,
-        headers={
-            "Content-Type": "application/json; charset=utf-8",
-            "User-Agent": "DiscordBot (https://github.com/yuki80180/bus-widget-api, 1.0)",
-        },
-        method="POST",
-    )
     try:
+        request = Request(
+            webhook_url,
+            data=body,
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "User-Agent": "DiscordBot (https://github.com/yuki80180/bus-widget-api, 1.0)",
+            },
+            method="POST",
+        )
         with urlopen(request, timeout=30) as response:
             status_code = response.getcode()
             if not 200 <= status_code < 300:
                 raise MonitorError(f"Discord notification failed with HTTP status {status_code}")
     except HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise MonitorError(f"Discord notification failed with HTTP status {exc.code}: {detail}") from exc
-    except URLError as exc:
-        raise MonitorError(f"Discord notification failed: {exc.reason}") from exc
+        # Never print a webhook URL, response body or an exception containing a secret.
+        exc.close()
+        raise MonitorError(f"Discord notification failed with HTTP status {exc.code}") from None
+    except (URLError, OSError, HTTPException, ValueError) as exc:
+        raise MonitorError(f"Discord notification failed ({type(exc).__name__})") from None
+
+
+def report_monitor_failure(stage: str) -> None:
+    # At most one alert attempt for a failed run. Do not retry a Discord POST:
+    # a lost response could follow a successfully delivered message.
+    try:
+        send_discord_notification(build_failure_message(stage))
+        print("Monitor failure notification sent.")
+    except MonitorError as exc:
+        print(f"Monitor failure notification not sent: {exc}", file=sys.stderr)
 
 
 def run_monitors() -> None:
@@ -226,14 +266,31 @@ def run_monitors() -> None:
     run_step("Run route search monitor", [python, "monitor/run_route_search_check.py"])
 
 
-def main() -> int:
+def main(*, dry_run: bool = False) -> int:
+    stage = "通常監視・発着指定検索"
     try:
         run_monitors()
+        stage = "取得結果の検証・差分計算"
         update_candidates = load_json(UPDATE_CANDIDATES_PATH)
         route_search_compare = load_json(ROUTE_SEARCH_COMPARE_PATH)
         status = build_status(update_candidates, route_search_compare)
-
+        if dry_run:
+            print("Dry run: no Discord or state access.")
+            print(canonical_json(status))
+            return 0
         previous_fingerprint = read_previous_fingerprint()
+    except (MonitorError, OSError, UnicodeError) as exc:
+        # Failed fetching/comparison must not use old files or change the last
+        # successful fingerprint. A failed run stays failed even if an alert
+        # is delivered. Never send a timetable-change message for this branch.
+        print(f"error: {exc}", file=sys.stderr)
+        if not dry_run:
+            report_monitor_failure(stage)
+        else:
+            print("Dry run failed: official data unavailable or invalid. No Discord or state access.", file=sys.stderr)
+        return 1
+
+    try:
         current_fingerprint = status["fingerprint"]
         has_diff = bool(status["has_diff"])
         changed_from_previous = previous_fingerprint != current_fingerprint
@@ -261,10 +318,14 @@ def main() -> int:
         print("State saved.")
         return 0
 
-    except MonitorError as exc:
+    except (MonitorError, OSError, UnicodeError) as exc:
+        # Do not send a second alert through the same webhook if the change
+        # notification itself failed; preserve the failure in Actions logs.
         print(f"error: {exc}", file=sys.stderr)
         return 1
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dry-run", action="store_true", help="Fetch and compare without notifications or state access.")
+    raise SystemExit(main(dry_run=parser.parse_args().dry_run))

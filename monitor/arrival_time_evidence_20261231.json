@@ -1,0 +1,5259 @@
+{
+  "source": "Hokutetsu route search 140,20261206. All nine searches captured 2026-12-31 JST, first departure search from 05:00. SHA-256 of saved HTML files.",
+  "base_commit": "4e12f9bf8d6fffc15480c2054ce89be8ffa4b989",
+  "sources": {
+    "kanazawa_station_to_uni_weekday": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "07:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:05",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:36",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:13",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:48",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:31",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:00",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:25",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "34",
+          "via": [
+            "久安五丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "いしかわ動物園"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:35",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "34",
+          "via": [
+            "久安五丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:28",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "09:31",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:00",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "09:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "10:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:50",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "10:31",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "10:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:20",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "山島台四丁目"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "10:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:35",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "11:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "11:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:20",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "11:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "12:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "12:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "12:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:18",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "13:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "13:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:58",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "13:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "14:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "14:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "14:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "15:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "15:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "15:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:34",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "16:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "16:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:06",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "34",
+          "via": [
+            "久安五丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "16:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:12",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "16:53",
+          "depart_stop": "金沢駅［東口１１］",
+          "depart_pole": "L",
+          "arrive_time": "17:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "49",
+          "via": [
+            "相木町",
+            "千代野ニュータウン"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "16:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:27",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "17:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:43",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "17:31",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:04",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "川北温泉"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "17:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:28",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "34",
+          "via": [
+            "久安五丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "17:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:28",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "17:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "18:06",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:39",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "18:16",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:49",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "18:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:59",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "18:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:21",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "18:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:24",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "川北温泉"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "19:16",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:43",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "19:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "19:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:13",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "19:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:26",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 11,
+          "depart_time": "20:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:47",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "山島台四丁目"
+          ]
+        },
+        {
+          "page_index": 11,
+          "depart_time": "20:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "21:11",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 11,
+          "depart_time": "21:31",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "21:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 11,
+          "depart_time": "22:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "22:36",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／54件）",
+            "start": 1,
+            "end": 5,
+            "total": 54
+          },
+          "sha256": "0d4302b8403b211d9503b670ee231e4708c2f19e79129733b01f5ee647cc2866"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／54件）",
+            "start": 6,
+            "end": 10,
+            "total": 54
+          },
+          "sha256": "5bf926a8dcaeef9f731e3dde4de67c174652ca67d6dc2e689fb2de25fb3141b6"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／54件）",
+            "start": 11,
+            "end": 15,
+            "total": 54
+          },
+          "sha256": "4729e4cb32bf3e8bd6daf2da89313f00948c10b754484c51deda9d8aba783bf2"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／54件）",
+            "start": 16,
+            "end": 20,
+            "total": 54
+          },
+          "sha256": "ed4f9ca181ed8c2b846b8c209a6f8383ec09df57c1d9ae431fd28a138d0d2bdc"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～25／54件）",
+            "start": 21,
+            "end": 25,
+            "total": 54
+          },
+          "sha256": "8c76bff2223fa49fbff86956637a9225d70d167b92d5327e7717c8ed75c56052"
+        },
+        {
+          "page_index": 6,
+          "range": {
+            "text": "（26～30／54件）",
+            "start": 26,
+            "end": 30,
+            "total": 54
+          },
+          "sha256": "954a15b3df20bb877623bf0174de1b83dc1e447644259efc56513b97752845d0"
+        },
+        {
+          "page_index": 7,
+          "range": {
+            "text": "（31～35／54件）",
+            "start": 31,
+            "end": 35,
+            "total": 54
+          },
+          "sha256": "5dc3a80e860c25bf4bfb5671df72c104634e3f94647a389a608767cdf5e987f2"
+        },
+        {
+          "page_index": 8,
+          "range": {
+            "text": "（36～40／54件）",
+            "start": 36,
+            "end": 40,
+            "total": 54
+          },
+          "sha256": "91fefc3674df5af03d4432c3bd7b54f737f49c50db72f02814743ebb58d9d0cd"
+        },
+        {
+          "page_index": 9,
+          "range": {
+            "text": "（41～45／54件）",
+            "start": 41,
+            "end": 45,
+            "total": 54
+          },
+          "sha256": "4993c9aa8b7492758034f0cf0cbd4ea8e6a271f836df307ba11334f231e6c9c0"
+        },
+        {
+          "page_index": 10,
+          "range": {
+            "text": "（46～50／54件）",
+            "start": 46,
+            "end": 50,
+            "total": 54
+          },
+          "sha256": "e4d581ea9d30bc24fda5ab444369d5c2e3a9c83976a9cc3a72dec389672f062f"
+        },
+        {
+          "page_index": 11,
+          "range": {
+            "text": "（51～54／54件）",
+            "start": 51,
+            "end": 54,
+            "total": 54
+          },
+          "sha256": "e488f2469b51879dfe7724ca08e6db8c5a7d32b6ae494658124a2d1f2265f6da"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢駅",
+        "landmark2": "0",
+        "dep_mei": "金沢工業大学",
+        "weekday": "0",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "uni_to_kanazawa_station_weekday": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "06:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:04",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "06:45",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:15",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "06:57",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:35",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:00",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:35",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:06",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:40",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "07:12",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:58",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "07:18",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:51",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅",
+            "学期休み期間のみ運行"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "07:23",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:57",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "34",
+          "via": [
+            "久安三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "07:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:15",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "49",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "07:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:14",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "07:42",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:17",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "07:53",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:26",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "07:59",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:31",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "08:13",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:54",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "08:29",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:03",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "34",
+          "via": [
+            "久安三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "09:03",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:41",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "09:04",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:40",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "09:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:59",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "34",
+          "via": [
+            "久安三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "10:00",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "10:34",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "34",
+          "via": [
+            "久安三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "10:13",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "10:51",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "10:16",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "10:52",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "10:47",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "11:20",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "11:14",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "11:50",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "11:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "12:11",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "12:06",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:41",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "12:06",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "12:42",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "12:38",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "13:08",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "12:56",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "13:32",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "13:15",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "13:49",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "13:31",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "14:07",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "13:51",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "14:27",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "14:05",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "14:43",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "14:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "14:44",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "14:30",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:06",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "14:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:22",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "14:53",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "15:28",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "14:56",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:32",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "15:06",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:42",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "15:21",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:57",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 8,
+          "depart_time": "15:31",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "16:09",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "16:00",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "16:38",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "16:10",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:46",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "16:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:53",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "16:21",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "16:56",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 9,
+          "depart_time": "16:30",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "17:08",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "17:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "17:54",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "17:32",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "18:11",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "18:34",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "19:08",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "18:55",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "19:30",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 10,
+          "depart_time": "19:08",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "19:44",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 11,
+          "depart_time": "19:31",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "20:03",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 11,
+          "depart_time": "21:36",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "22:06",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／52件）",
+            "start": 1,
+            "end": 5,
+            "total": 52
+          },
+          "sha256": "ce04a44c4d354f4d7840f4b24be52889b3ccf3abdaf1e942b6ac913e36ca7b8f"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／52件）",
+            "start": 6,
+            "end": 10,
+            "total": 52
+          },
+          "sha256": "0c1d336dd93113277e839029739e9a86c6b22d8bf9fb84fbe9dec153b2ba0afc"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／52件）",
+            "start": 11,
+            "end": 15,
+            "total": 52
+          },
+          "sha256": "db3a2cbbae2b09d961ac83b17703c4232b5f8068fe6cc4cfb485ecea61aeff56"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／52件）",
+            "start": 16,
+            "end": 20,
+            "total": 52
+          },
+          "sha256": "c6952324442860360cb3a213b6867eed3f737d0dc99bd45b9ebe08eb04dcdce4"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～25／52件）",
+            "start": 21,
+            "end": 25,
+            "total": 52
+          },
+          "sha256": "a62802a8686ff4b9ba846451ee2bde6bc668751fa7d11321aea2d9122d7315a4"
+        },
+        {
+          "page_index": 6,
+          "range": {
+            "text": "（26～30／52件）",
+            "start": 26,
+            "end": 30,
+            "total": 52
+          },
+          "sha256": "5cb736a647c68832046cd127322ed7af9b574d25132ff530bd51f4e436cf3ecd"
+        },
+        {
+          "page_index": 7,
+          "range": {
+            "text": "（31～35／52件）",
+            "start": 31,
+            "end": 35,
+            "total": 52
+          },
+          "sha256": "5aa064108afbffd100970008c05af5b0456d7ddbae294ede41fb694310a13458"
+        },
+        {
+          "page_index": 8,
+          "range": {
+            "text": "（36～40／52件）",
+            "start": 36,
+            "end": 40,
+            "total": 52
+          },
+          "sha256": "4a21d72024cc8abaf40b13a6a68595a79e353aba730af458fcabfead4af6fb01"
+        },
+        {
+          "page_index": 9,
+          "range": {
+            "text": "（41～45／52件）",
+            "start": 41,
+            "end": 45,
+            "total": 52
+          },
+          "sha256": "f6c34ea69ffd8e64a7e53e23a5cd7b01ec87fec809359deee4bdfa8cd7359d2d"
+        },
+        {
+          "page_index": 10,
+          "range": {
+            "text": "（46～50／52件）",
+            "start": 46,
+            "end": 50,
+            "total": 52
+          },
+          "sha256": "f0dc558a77f1b5791b0bfb90f0b09586c87d815b27758d57a897db2a7aafca18"
+        },
+        {
+          "page_index": 11,
+          "range": {
+            "text": "（51～52／52件）",
+            "start": 51,
+            "end": 52,
+            "total": 52
+          },
+          "sha256": "879f303579a16c4d5d0a90b52135282d6d11e6607f2cbcef379ad032fa53373f"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢工業大学",
+        "landmark2": "0",
+        "dep_mei": "金沢駅",
+        "weekday": "0",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "uni_to_nakahashi_weekday": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "06:52",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:20",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:19",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:46",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:28",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:58",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:09",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:38",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:30",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:56",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:02",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:52",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:19",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:31",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:58",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "11:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "13:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "14:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "14:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "15:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "15:50",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:17",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "16:00",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:27",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "16:40",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "17:07",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "16:56",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "17:24",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "17:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:02",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "18:50",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "19:15",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "19:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "19:50",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "19:50",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "20:15",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "20:20",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "20:45",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "20:45",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "21:10",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "21:06",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "21:32",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／24件）",
+            "start": 1,
+            "end": 5,
+            "total": 24
+          },
+          "sha256": "801ff65aca590da14660d65c5ecfad6d51d27256b28f1998b02de29ca5391633"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／24件）",
+            "start": 6,
+            "end": 10,
+            "total": 24
+          },
+          "sha256": "8fc63a9228883af5947b0ccdbcb96cad2221cb5e6533ab870603eaabe4c4e66b"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／24件）",
+            "start": 11,
+            "end": 15,
+            "total": 24
+          },
+          "sha256": "41285e4d36fe95a155db420801c49750e928b1ab68d9e38260ba0bd1e84ea237"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／24件）",
+            "start": 16,
+            "end": 20,
+            "total": 24
+          },
+          "sha256": "6d292736ec15f31acda6c5f1e3b1c6cbeb6d233a93009444d01c026b75e6346f"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～24／24件）",
+            "start": 21,
+            "end": 24,
+            "total": 24
+          },
+          "sha256": "dac76ca379312cc3663197df05ef671c191a677ca3408f5a637ba035b14728c6"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢工業大学",
+        "landmark2": "0",
+        "dep_mei": "中橋",
+        "weekday": "0",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "kanazawa_station_to_uni_saturday": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:20",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:16",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:50",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "09:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "いしかわ動物園"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "09:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "10:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:21",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "12:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "いしかわ動物園"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:30",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:20",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "14:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "山島台四丁目"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "15:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "15:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "15:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "15:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:25",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "17:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "17:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:36",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:05",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:16",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "19:06",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:32",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "19:36",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:02",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "19:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:23",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:36",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "21:06",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "21:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "21:51",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／35件）",
+            "start": 1,
+            "end": 5,
+            "total": 35
+          },
+          "sha256": "7996f54940108eafa5249fd66e9ede2b49c3114fc5d8bea977495f7da1f92a48"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／35件）",
+            "start": 6,
+            "end": 10,
+            "total": 35
+          },
+          "sha256": "5a84220e4a57ab14cb3bbd4a8d918e20418af8219085d26dc441d57df5b3ca41"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／35件）",
+            "start": 11,
+            "end": 15,
+            "total": 35
+          },
+          "sha256": "a0a04dd057cde762c9345b60ef1e1785401ae6b97e57ebbcd36f6d4a8f925781"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／35件）",
+            "start": 16,
+            "end": 20,
+            "total": 35
+          },
+          "sha256": "3acc72bafff4790ec3963ebeb4cdb961547fc7ceb2bbce38589f8bf5c9b4e3c4"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～25／35件）",
+            "start": 21,
+            "end": 25,
+            "total": 35
+          },
+          "sha256": "bfda4b68846d2bac2ede1c5effcb2ea234573c59fc3b0671352e2e0cc16d57f0"
+        },
+        {
+          "page_index": 6,
+          "range": {
+            "text": "（26～30／35件）",
+            "start": 26,
+            "end": 30,
+            "total": 35
+          },
+          "sha256": "bdebdeb5fa77392225ee7ff7b80bd6e9af957b485dd0b9bb5f061184e3ca752f"
+        },
+        {
+          "page_index": 7,
+          "range": {
+            "text": "（31～35／35件）",
+            "start": 31,
+            "end": 35,
+            "total": 35
+          },
+          "sha256": "550e7c822fcf6a8cda337c1be694d85611aad3797b79c990d40ea483eba4abac"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢駅",
+        "landmark2": "0",
+        "dep_mei": "金沢工業大学",
+        "weekday": "1",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "uni_to_kanazawa_station_saturday": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:14",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:44",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:17",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:17",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:47",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:34",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:04",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "09:05",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:39",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "34",
+          "via": [
+            "久安三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:07",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:37",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:43",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:17",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "10:55",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:01",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "11:36",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:26",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "11:58",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "11:37",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:13",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:01",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "12:36",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:15",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:50",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:38",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "13:16",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:51",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "13:27",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "13:17",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "13:51",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "13:48",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "14:26",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "13:59",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "14:35",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:31",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:03",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:58",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "15:36",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "15:13",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:49",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:49",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:13",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "16:45",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "17:09",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "17:46",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "17:21",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:00",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "17:51",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "18:23",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:38",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "19:12",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:41",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "19:15",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "19:36",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "20:09",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "19:56",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "20:28",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "20:58",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:50",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "21:20",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／32件）",
+            "start": 1,
+            "end": 5,
+            "total": 32
+          },
+          "sha256": "24a0e839f74a574ac660467887a636ed24bc72e90090d4ec9fbee5d6ec605f4b"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／32件）",
+            "start": 6,
+            "end": 10,
+            "total": 32
+          },
+          "sha256": "8e0ee1d58755c0483c05cf8a7121edc1bd822f395e0f4a32dc82d3dcca7866d2"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／32件）",
+            "start": 11,
+            "end": 15,
+            "total": 32
+          },
+          "sha256": "28a6ab6c4c2acd5b415bb24f9a05d116796b3e239febc555dd9a2fe6feab1b14"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／32件）",
+            "start": 16,
+            "end": 20,
+            "total": 32
+          },
+          "sha256": "b087cfa5613a16813424cf209fbe7149d30b84428c068a413fe18d09201c4f51"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～25／32件）",
+            "start": 21,
+            "end": 25,
+            "total": 32
+          },
+          "sha256": "b5d1215f4ef691fa914452d46db7604bc704bb70c5d16d6746a6d86afd45714a"
+        },
+        {
+          "page_index": 6,
+          "range": {
+            "text": "（26～30／32件）",
+            "start": 26,
+            "end": 30,
+            "total": 32
+          },
+          "sha256": "4095806cef0b58087962166ffb10f921442b36ea6b5a705ae5b320df8319a4ba"
+        },
+        {
+          "page_index": 7,
+          "range": {
+            "text": "（31～32／32件）",
+            "start": 31,
+            "end": 32,
+            "total": 32
+          },
+          "sha256": "320aa7813118558a6ecd30cf2103d0713af37185e35b0e5851c2c7e1fb4bb744"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢工業大学",
+        "landmark2": "0",
+        "dep_mei": "金沢駅",
+        "weekday": "1",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "uni_to_nakahashi_saturday": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:04",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:29",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:32",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:58",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:54",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:20",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:14",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:40",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:20",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:46",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:12",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:51",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "10:12",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:15",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "10:41",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "11:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "11:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "13:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "14:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "14:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "15:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "15:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "16:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "17:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "17:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "18:30",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:56",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／18件）",
+            "start": 1,
+            "end": 5,
+            "total": 18
+          },
+          "sha256": "20a9bb867e6820c824a973a46bc5f6208da507499e20e96c7ca297739b6c22f6"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／18件）",
+            "start": 6,
+            "end": 10,
+            "total": 18
+          },
+          "sha256": "66d104210d5f4c05f562224a34bcb2a2aa06ab811809505e236109efa1c9d554"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／18件）",
+            "start": 11,
+            "end": 15,
+            "total": 18
+          },
+          "sha256": "ecc9c18a66f4af905088e63fc40980b8ada4626a7d0093c0fb70bc9e6a8f0211"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～18／18件）",
+            "start": 16,
+            "end": 18,
+            "total": 18
+          },
+          "sha256": "8d203521961f4ee802d17ceff2418ffcedb62a78b13963fdf587c8822ac130f3"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢工業大学",
+        "landmark2": "0",
+        "dep_mei": "中橋",
+        "weekday": "1",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "kanazawa_station_to_uni_weekend": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:20",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:16",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "08:50",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "09:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "09:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "いしかわ動物園"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "09:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "10:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "10:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "11:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:21",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "12:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "12:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "いしかわ動物園"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:30",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢工業大学"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:31",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "13:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:51",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:20",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "14:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "14:55",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "山島台四丁目"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "15:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "15:21",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "15:56",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "15:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "15:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:25",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "16:40",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "17:15",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "17:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:01",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "17:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "18:10",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:36",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:05",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:46",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:16",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "19:06",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "19:32",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "四十万",
+            "緑が丘十丁目"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "19:36",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:02",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "19:56",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:23",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "A",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "南ヶ丘病院"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:11",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "20:36",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:41",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "21:06",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "21:26",
+          "depart_stop": "金沢駅［東口１０］",
+          "depart_pole": "I",
+          "arrive_time": "21:51",
+          "arrive_stop": "金沢工業大学",
+          "arrive_pole": "C",
+          "line": "33",
+          "via": [
+            "寺地",
+            "南部車庫"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／35件）",
+            "start": 1,
+            "end": 5,
+            "total": 35
+          },
+          "sha256": "3f64c07f069f02e00138326c8408f043ec9957af74c099ce0ddcf839d9175ad4"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／35件）",
+            "start": 6,
+            "end": 10,
+            "total": 35
+          },
+          "sha256": "5f8ec26527dcf94279f47a985785a44db057832468c2bf308c6cf746be2dbd15"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／35件）",
+            "start": 11,
+            "end": 15,
+            "total": 35
+          },
+          "sha256": "58b4cea723dbb105b5eb77401fd3e08f424f14925debcfa2b1085111fe33b995"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／35件）",
+            "start": 16,
+            "end": 20,
+            "total": 35
+          },
+          "sha256": "1263a6bad45189737391e0c14a7ca01be7ce0030daf32a0e5dd378753a2008a8"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～25／35件）",
+            "start": 21,
+            "end": 25,
+            "total": 35
+          },
+          "sha256": "357f52e6f868caa85b49821a0c6bcea44d7b4c2d61fd87e6ceaa7638ba20e649"
+        },
+        {
+          "page_index": 6,
+          "range": {
+            "text": "（26～30／35件）",
+            "start": 26,
+            "end": 30,
+            "total": 35
+          },
+          "sha256": "6b78f1a537b2579ad3caf4ab2b2d23279b57675f4b21ed8988eed249c412efe2"
+        },
+        {
+          "page_index": 7,
+          "range": {
+            "text": "（31～35／35件）",
+            "start": 31,
+            "end": 35,
+            "total": 35
+          },
+          "sha256": "f3b4b564064a936794f71757222121aaa1acbf7bd44b9f1fd20f4f82d504688b"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢駅",
+        "landmark2": "0",
+        "dep_mei": "金沢工業大学",
+        "weekday": "2",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "uni_to_kanazawa_station_weekend": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:14",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "07:44",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:17",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:17",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:47",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:34",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:04",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "09:05",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:39",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "34",
+          "via": [
+            "久安三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:07",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:37",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:43",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:17",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "10:55",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:01",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "11:36",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "11:26",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "11:58",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "11:37",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:13",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:01",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "12:36",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:15",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:50",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:38",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "13:16",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:51",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "13:27",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "13:17",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "13:51",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "13:48",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "14:26",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "13:59",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "14:35",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:31",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:03",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "14:58",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "15:36",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "15:13",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "15:49",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:11",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:49",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "16:13",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "16:45",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "17:09",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "17:46",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 5,
+          "depart_time": "17:21",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:00",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "17:51",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "18:23",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:38",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "19:12",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "18:41",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "19:15",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "19:36",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "20:09",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 6,
+          "depart_time": "19:56",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "20:28",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "39",
+          "via": [
+            "泉野三丁目",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "20:58",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        },
+        {
+          "page_index": 7,
+          "depart_time": "20:50",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "21:20",
+          "arrive_stop": "金沢駅［東口降車場］",
+          "arrive_pole": "T",
+          "line": "33",
+          "via": [
+            "寺地",
+            "金沢駅"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／32件）",
+            "start": 1,
+            "end": 5,
+            "total": 32
+          },
+          "sha256": "b40ede28225d6ab782234db3ce54b7edc66237e78aa88cf167e85de7c3cb9fbb"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／32件）",
+            "start": 6,
+            "end": 10,
+            "total": 32
+          },
+          "sha256": "26c8c5486f66a8a0808f47b40274a8e482bfcab64403bc9e4301beda69f11b2e"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／32件）",
+            "start": 11,
+            "end": 15,
+            "total": 32
+          },
+          "sha256": "54961c009b0c8ede8872660170eef348a441ad21a8adecc6c0be65fb407e9746"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～20／32件）",
+            "start": 16,
+            "end": 20,
+            "total": 32
+          },
+          "sha256": "041f0b0956419b2ea2914fde4d3884e44faef6c0c4becfe9482843f9fd15a5c2"
+        },
+        {
+          "page_index": 5,
+          "range": {
+            "text": "（21～25／32件）",
+            "start": 21,
+            "end": 25,
+            "total": 32
+          },
+          "sha256": "aea27afb0fb72ca894ad12360f09d6160afb97c75cf05366aad971c988bb53cc"
+        },
+        {
+          "page_index": 6,
+          "range": {
+            "text": "（26～30／32件）",
+            "start": 26,
+            "end": 30,
+            "total": 32
+          },
+          "sha256": "609a009da81df154ea91c2fde51d70c4f450ade6020ed9290f21f4f9692fa3e0"
+        },
+        {
+          "page_index": 7,
+          "range": {
+            "text": "（31～32／32件）",
+            "start": 31,
+            "end": 32,
+            "total": 32
+          },
+          "sha256": "448e666419c1629d36b9a7c0b9cb637a1d75184600a270f47ee30468774dd48f"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢工業大学",
+        "landmark2": "0",
+        "dep_mei": "金沢駅",
+        "weekday": "2",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    },
+    "uni_to_nakahashi_weekend": {
+      "rows": [
+        {
+          "page_index": 1,
+          "depart_time": "07:04",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:29",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:32",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "07:58",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "07:54",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:20",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:14",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "08:40",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 1,
+          "depart_time": "08:20",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "08:46",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "08:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "09:12",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:25",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "09:51",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "09:46",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "10:12",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:15",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "D",
+          "arrive_time": "10:41",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "寺地",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 2,
+          "depart_time": "10:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "11:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "11:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "12:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "12:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "13:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "13:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "14:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "14:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "15:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "60",
+          "via": [
+            "久安三丁目",
+            "金石"
+          ]
+        },
+        {
+          "page_index": 3,
+          "depart_time": "15:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "16:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "16:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "17:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "17:35",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:01",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "63",
+          "via": [
+            "久安三丁目",
+            "大野港"
+          ]
+        },
+        {
+          "page_index": 4,
+          "depart_time": "18:30",
+          "depart_stop": "金沢工業大学",
+          "depart_pole": "B",
+          "arrive_time": "18:56",
+          "arrive_stop": "中橋",
+          "arrive_pole": "A",
+          "line": "61",
+          "via": [
+            "久安三丁目",
+            "大野"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page_index": 1,
+          "range": {
+            "text": "（1～5／18件）",
+            "start": 1,
+            "end": 5,
+            "total": 18
+          },
+          "sha256": "514933d012387697efaf347a5e4c8adcf9d29df072dde1f309e2670a8e66b955"
+        },
+        {
+          "page_index": 2,
+          "range": {
+            "text": "（6～10／18件）",
+            "start": 6,
+            "end": 10,
+            "total": 18
+          },
+          "sha256": "4e8d69f915addaa7c17b2c1b74a2a9df63677fee604d1362da4aee3124ac8710"
+        },
+        {
+          "page_index": 3,
+          "range": {
+            "text": "（11～15／18件）",
+            "start": 11,
+            "end": 15,
+            "total": 18
+          },
+          "sha256": "099b006a6084d49beb15a31ca337d022e0b6f96bced38aa7234f0d3a56eb8b85"
+        },
+        {
+          "page_index": 4,
+          "range": {
+            "text": "（16～18／18件）",
+            "start": 16,
+            "end": 18,
+            "total": 18
+          },
+          "sha256": "3944ed16dc7c1a5433e3ce2fd838973cf966c7a6b412b89af94b1a4f2db4d2bc"
+        }
+      ],
+      "request": {
+        "diaseq": "140,20261206",
+        "landmark1": "0",
+        "arr_mei": "金沢工業大学",
+        "landmark2": "0",
+        "dep_mei": "中橋",
+        "weekday": "2",
+        "pathway": "0",
+        "hour": "05",
+        "min": "00"
+      },
+      "diaseq": "140,20261206",
+      "url": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php",
+      "retrieved_on": "2026-12-31"
+    }
+  },
+  "excluded": [
+    {
+      "direction": "to_station",
+      "day_type": "weekday",
+      "time": "07:18",
+      "line": "33",
+      "stop": "D",
+      "reason": "Official result: school holiday periods only; specific operating days unverified"
+    }
+  ],
+  "baseline_identity": {
+    "original_214_row_digest": "1259a777a89a924cce077c8a963283b2a6205b613c4608e2a7efa2c458f5253d",
+    "unchanged_207_rows_digest": "687ae9f9bb5dd429373baaa05483325f9183d35bc4f1fdea3b9df6e89cae6ad0",
+    "unchanged_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      52,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214
+    ],
+    "updated_ids": [
+      51,
+      53,
+      55
+    ],
+    "removed_ids": [
+      23,
+      35,
+      39,
+      54
+    ],
+    "inserted_ids": [
+      215,
+      216,
+      217,
+      218
+    ]
+  },
+  "candidate_schedule_digest": "d36a190afe24da053c223a8827b56c1e729693a875461c4bf8da1b52870c385a",
+  "candidate_db_rows_digest": "3c7f5970210928994df947192ab87f9d46a3295e7d8d745756c3ea5716a8b064"
+}

@@ -1,6 +1,6 @@
 """Capture real local API fixtures for October Web/Scriptable regression.
 
-Run after the normal local database build: python init_db.py.
+Use the committed database after running python verify_db.py.
 This helper reads the database in SQLite read-only mode and writes only ignored
 API fixture JSON. It does not require historical generated audit artifacts.
 """

@@ -19,11 +19,11 @@ EXPECTED_COUNTS = {("to_uni", "weekday"): 54, ("to_uni", "weekend"): 35,
                    ("to_nakahashi", "weekday"): 24, ("to_nakahashi", "weekend"): 18}
 ADDED = [("to_station", "07:25", "08:15", "(49) 泉野・金沢駅行", "B"),
          ("to_uni", "16:53", "17:31", "(49) 相木町・千代野ニュータウン行", "A"),
-         ("to_uni", "19:46", "20:13", "(33) 寺地・四十万行", "C"),
-         ("to_uni", "20:21", "20:47", "(33) 寺地・四十万行", "C"),
+         ("to_uni", "19:46", "20:13", "(33) 寺地・南部車庫行", "C"),
+         ("to_uni", "20:21", "20:47", "(33) 寺地・山島台四丁目行", "C"),
          ("to_uni", "20:41", "21:11", "(39) 泉野", "A"),
-         ("to_uni", "21:31", "21:56", "(33) 寺地・四十万行", "C"),
-         ("to_uni", "22:11", "22:36", "(33) 寺地・四十万行", "C")]
+         ("to_uni", "21:31", "21:56", "(33) 寺地・南部車庫行", "C"),
+         ("to_uni", "22:11", "22:36", "(33) 寺地・南部車庫行", "C")]
 REMOVED = [("to_uni", "12:51", "(33) 寺地", "A"),
            ("to_uni", "16:26", "(39) 泉野", "A"),
            ("to_uni", "17:26", "(39) 泉野", "A"),
@@ -69,10 +69,14 @@ class OctoberTimetableTests(unittest.TestCase):
         self.assertEqual((report["total"], report["arrival_time_present"], report["arrival_time_null"]), (214, 214, 0))
         with closing(sqlite3.connect((ROOT / "bus.db").as_uri() + "?mode=ro", uri=True)) as conn:
             rows = conn.execute("SELECT direction,day_type,time,line,stop,arrival_time FROM bus_schedule ORDER BY id").fetchall()
-            self.assertEqual(rows, self.records)
+            # IDs follow production identities, independently of JSON array positions.
+            self.assertCountEqual(rows, self.records)
             self.assertEqual(conn.execute("PRAGMA integrity_check").fetchone(), ("ok",))
             self.assertEqual(conn.execute("PRAGMA foreign_key_check").fetchall(), [])
-            self.assertEqual(conn.execute("SELECT seq FROM sqlite_sequence WHERE name='bus_schedule'").fetchone(), (214,))
+            self.assertEqual(conn.execute("SELECT seq FROM sqlite_sequence WHERE name='bus_schedule'").fetchone(), (218,))
+            self.assertIn(("idx_bus_schedule_lookup",), conn.execute(
+                "SELECT name FROM sqlite_master WHERE type='index'").fetchall())
+            self.assertTrue(any(index[2] for index in conn.execute("PRAGMA index_list(bus_schedule)")))
 
     def test_seven_added_and_seven_removed_are_exact(self):
         departures = {(r, d, b["time"], b["line"], b["stop"]) for r, days in self.schedule.items() for d, buses in days.items() for b in buses}

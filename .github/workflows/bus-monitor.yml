@@ -10,12 +10,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: bus-monitor
+  group: bus-monitor-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   monitor:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -27,15 +28,24 @@ jobs:
           python-version: "3.13"
 
       - name: Restore monitor state
+        if: github.ref == 'refs/heads/main'
         uses: actions/cache@v6
         with:
           path: .monitor_state/
           key: bus-monitor-state-${{ github.ref_name }}-${{ github.run_id }}
           restore-keys: |
             bus-monitor-state-${{ github.ref_name }}-
-            bus-monitor-state-
+
+      - name: Check monitor resilience without external notifications
+        if: github.ref != 'refs/heads/main'
+        run: python -m unittest discover -s tests -p test_monitor_resilience.py -v
+
+      - name: Verify official monitor on development branch
+        if: github.ref != 'refs/heads/main'
+        run: python monitor/run_automated_monitor.py --dry-run
 
       - name: Run automated monitor
+        if: github.ref == 'refs/heads/main'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python monitor/run_automated_monitor.py

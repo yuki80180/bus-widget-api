@@ -17,6 +17,11 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, build_opener
 
+if __package__:
+    from .official_http import read_official_text
+else:
+    from official_http import read_official_text
+
 BASE_URL = "https://arj.hokutetsu.co.jp/timetable"
 DEFAULT_DEBUG_DIR = Path(__file__).resolve().parent / "debug"
 PATHWAY_PATH = "pathway.php"
@@ -177,9 +182,7 @@ class RouteSearchClient:
                 "Referer": self.base_url + "/" + PATHWAY_PATH,
             },
         )
-        with self.opener.open(request, timeout=30) as response:
-            charset = response.headers.get_content_charset() or "utf-8"
-            return response.read().decode(charset, errors="replace")
+        return read_official_text(self.opener, request)
 
 
 def save_text(path: Path, content: str) -> None:

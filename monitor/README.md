@@ -1,5 +1,7 @@
 # Schedule Monitor
 
+> 12月6日版の[照合記録](ARRIVAL_TIMES.md)では、金沢駅行07:18は学期休み期間のみのため確認待ち。通常監視と発着指定検索で同じ便が追加候補として出ます。07:25の49系統は引き続き通常便です。
+
 北陸鉄道の公式時刻表データと既存の `schedule.json` を比較し、変更候補を人間が確認するための監視補助ツールです。
 
 この monitor 機能は自動更新機能ではありません。`schedule.json` は自動変更しません。`bus.db` も自動変更しません。確認済み候補を記録しても、その候補を自動適用する処理はありません。
@@ -194,6 +196,7 @@ python monitor/research_route_search.py --hour 08 --minute 30
 - `cron`: `17 5 * * *`
 - `timezone`: `Asia/Tokyo`
 - Python: `3.13`
+- 実行上限は15分です。main以外の手動実行では、通信障害テストに続いて `python monitor/run_automated_monitor.py --dry-run` で実データを取得・比較します。Discordの秘密値は渡さず、状態の復元・保存も行いません。取得・比較に失敗した場合は非0で終了します。mainでのみ通常の通知と状態管理を行います。
 
 自動実行のrunnerは `monitor/run_automated_monitor.py` です。処理順は以下です。
 
@@ -258,11 +261,10 @@ json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 - cache key: `bus-monitor-state-${{ github.ref_name }}-${{ github.run_id }}`
 - restore-keys:
   - `bus-monitor-state-${{ github.ref_name }}-`
-  - `bus-monitor-state-`
 
 ### 通知条件
 
-Discord通知は「差分内容が変化し、現在差分あり」の場合だけ行います。
+時刻表の変更候補のDiscord通知は「差分内容が変化し、現在差分あり」の場合だけ行います。監視処理自体に失敗した場合は、別の監視エラー通知を試みます。
 
 - 前回状態なし + 差分なし: 通知なし、保存
 - 前回状態なし + 差分あり: Discord通知、送信成功後に保存
@@ -273,6 +275,18 @@ Discord通知は「差分内容が変化し、現在差分あり」の場合だ�
 差分ありから差分なしになった後、同じ差分が再発した場合は、前回fingerprintと異なるため再通知します。
 
 Discord通知が必要な場合に送信へ失敗したときは、stateを保存せず非0終了します。通知不要時は `DISCORD_WEBHOOK_URL` が未設定でも正常終了できます。
+
+### 公式サイトとの通信障害・不完全取得対策（修正候補）
+
+- 通常monitorとroute searchで共通の `official_http.py` を利用する。公式検索のGETと読み取り専用のPOSTに限定する。
+- 接続・読み取りは従来と同じ30秒タイムアウト。再試行は最大2回（5秒、15秒の待機）。一過性の通信障害とHTTP 408/429/500/502/503/504が対象。
+- 429/503等の `Retry-After` があれば待機時間を尊重する。60秒を超える場合は、その実行を中断する。403/404、証明書検証失敗、恒久的なDNSエラーは再試行しない。
+- 公式の方面選択リストと設定済みコードを照合してから取得する。KIT行き（通常monitorでは調査専用）のC停留所・日祝でコード101が提供されておらず、旧実装は無効なコードを送って「データが不正です」と返されていた。調査専用方向では存在するコードだけを送信し、除外をログに記録する。更新候補対象方向のコード欠落は路線・コード体系変更の可能性を考慮して自動判断せず停止する。
+- 通常monitorでは時刻表のテーブルがない応答、選択便に含まれる不正時刻、方向・日種別の全便が空の場合を取得失敗扱いにする。全便休止が本当に起きている場合でも自動削除とせず、手動確認する。route searchは全ページの範囲・件数を検査する。
+- 取得・比較・結果検証に失敗した場合、古い候補を比較に流用せず、前回fingerprintを変更せず、非0で終了する。通常の差分通知とは別の「バス時刻表監視エラー」を既存webhookへ1回だけ試みる。実際に通知できたか否かにかかわらず、Actionsの実行は失敗判定。通知本文は処理段階と実行URLのみで、webhook・エラー応答本文を公開しない。
+- Discord POSTは重複送信の可能性があるため自動再試行しない。差分通知に失敗した場合も同じwebhookへ直ちに別の通知を再送しない。
+- 通信エラー通知は実行単位。失敗が翌日も続く場合には再通知されるため、必要に応じ運用側で確認する。失敗した実行と失敗通知を成功扱いしない。
+- 2026-12-31のGitHub Actions #149では、再有効化後も公式HTTPS取得が2回ともタイムアウトした。GitHubランナーからの接続そのものの問題を直す保証はなく、修正候補は本番未反映。実運用での検証が必要。
 
 ### Discord通知
 
@@ -286,9 +300,9 @@ Discord Webhookリクエストでは、Cloudflare 1010対策としてUser-Agent�
 User-Agent: DiscordBot (https://github.com/yuki80180/bus-widget-api, 1.0)
 ```
 
-### 実環境確認済み
+### 旧版の実環境確認記録
 
-以下は実環境のGitHub Actionsで確認済みです。
+以下は旧版での確認項目です。開発ブランチの実行結果は本番通知やキャッシュ復元の確認に使えません。
 
 - monitor自動実行
 - route search自動実行
@@ -588,4 +602,4 @@ monitor は確認用のファイルを `monitor/` と `monitor/debug/` 配下に
 
 公式確認済み `arrival_time`（HH:MM/null）をextract→normalize→compare→proposal→previewへ保持します。旧入力の到着欠落は扱え、登録済み到着を欠落だけで消しません。`arrival_time_changes` は到着のみの変更を表し、曖昧な対応はvalidation errorとして隔離します。runnerのfail-on-diff・fingerprintにも含めます。到着のみのproposalはneeds_reviewで、自動承認・実適用はありません。
 
-全214便の公式根拠、方向とstopの意味、207便の確認値・7便のnull一覧、DB移行とoffline監査は [ARRIVAL_TIMES.md](ARRIVAL_TIMES.md) を参照してください。
+全214便の公式根拠、方向とstopの意味、DBのIDとオフライン監査は [ARRIVAL_TIMES.md](ARRIVAL_TIMES.md) を参照してください。

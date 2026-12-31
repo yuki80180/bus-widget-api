@@ -2,7 +2,7 @@ import os
 import re
 import sqlite3
 from contextlib import closing
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from flask import Flask, jsonify, render_template, request
@@ -44,8 +44,15 @@ JST = timezone(timedelta(hours=9), name="JST")
 JAPAN_HOLIDAYS = JPHoliday()
 NEXT_SERVICE_SEARCH_DAYS = 7
 
+# Published for Kanazawa city route buses for the 2026-2027 season.
+# https://www.kanazawa-kankoukyoukai.or.jp/article/detail_486.html
+# Do not extrapolate to other years or school/Obon breaks without confirmation.
+SPECIAL_WEEKEND_PERIODS = ((date(2026, 12, 29), date(2027, 1, 3)),)
+
 
 def get_service_day_type(service_date):
+    if any(start <= service_date <= end for start, end in SPECIAL_WEEKEND_PERIODS):
+        return "weekend"
     if service_date.weekday() >= 5 or JAPAN_HOLIDAYS.is_holiday(service_date):
         return "weekend"
     return "weekday"
@@ -55,7 +62,7 @@ def get_db_connection():
     if not DB_PATH.exists():
         raise FileNotFoundError(f"Database file was not found: {DB_PATH}")
 
-    conn = sqlite3.connect(DB_PATH)
+    conn = sqlite3.connect(f"{DB_PATH.resolve().as_uri()}?mode=ro", uri=True, timeout=2)
     conn.row_factory = sqlite3.Row
     return conn
 
@@ -175,9 +182,36 @@ def healthz():
     return jsonify({"status": "ok"})
 
 
+@app.route("/readyz")
+def readyz():
+    """Report readiness of every direction/day group without writing to SQLite."""
+    try:
+        with closing(get_db_connection()) as conn:
+            groups = conn.execute(
+                """
+                SELECT direction, day_type, COUNT(*) AS total,
+                       COUNT(id) AS ids, COUNT(time) AS times,
+                       COUNT(line) AS lines, COUNT(stop) AS stops
+                FROM bus_schedule GROUP BY direction, day_type
+                """
+            ).fetchall()
+        expected = {(direction, day) for direction in VALID_DIRECTIONS
+                    for day in ("weekday", "weekend")}
+        actual = {(row["direction"], row["day_type"]) for row in groups}
+        if actual != expected or any(
+            row["total"] != row[key]
+            for row in groups for key in ("ids", "times", "lines", "stops")
+        ):
+            return jsonify({"status": "error", "code": "schedule_unavailable"}), 503
+    except (FileNotFoundError, sqlite3.Error):
+        app.logger.exception("Schedule readiness check failed")
+        return jsonify({"status": "error", "code": "schedule_unavailable"}), 503
+    return jsonify({"status": "ok"})
+
+
 @app.after_request
 def disable_schedule_api_cache(response):
-    if request.path in {"/api/next_bus", "/api/timetable"}:
+    if request.path in {"/api/next_bus", "/api/timetable", "/readyz"}:
         response.headers["Cache-Control"] = "no-store"
     return response
 

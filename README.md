@@ -22,13 +22,13 @@ Windows PowerShellでは、Python 3を用意して次のように起動します
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python init_db.py
+python verify_db.py
 python app.py
 ```
 
 ブラウザで `http://127.0.0.1:5000/` を開きます。`init_db.py` は `schedule.json` から `bus.db` を再生成するため、時刻表を変更する意図がある場合にだけ実行してください。
 
-既存DBの便・IDを保ち、到着列だけを追加・更新する場合は `python init_db.py --migrate-arrivals` を使います。発車時刻・系統・停留所・方向・日種別・件数がscheduleと一致しないDBは変更前に拒否します。移行はtransaction内で実施し、繰り返し実行できます。旧DBのままAPIを起動した場合は到着をnullで返し、request中のschema変更は行いません。Renderのbuildでは従来どおり再生成します。
+通常は同梱DBを読み取り専用で検証します。`python init_db.py` は配列順にIDを振り直すため、既存IDを維持する環境では使いません。到着列のみを移行する `python init_db.py --migrate-arrivals` は、発車時刻・系統・停留所・方向・日種別・件数がscheduleと一致しないDBを変更前に拒否します。旧DBで到着列がなければAPIは到着をnullで返し、リクエスト中にDBを変更しません。
 
 依存関係をインストール後、テストは次のコマンドで実行できます。
 
@@ -52,7 +52,9 @@ python -m unittest discover -s tests -v
 
 `arrival_time` は `/api/next_bus`、`/api/timetable`、`next_service.bus` 共通です。`time` は発車時刻のままです。到着先は `to_uni` がKITのA/C停留所、`to_station` が金沢駅東口降車場、`to_nakahashi` が中橋です。平均所要時間や系統番号だけによる推測は使用しません。2026-10-01改正ダイヤの214便すべてに公式到着時刻を保存しています。根拠と検証手順は [到着時刻データの記録](monitor/ARRIVAL_TIMES.md) に記載しています。
 
-ヘルスチェックは `GET /healthz` です。
+`GET /healthz` は従来どおり稼働確認に使います。`GET /readyz` はSQLiteを読み取り、全方向・日種別の6区分と必須列を確認します。利用できない場合は503を返します。全便の照合は `python verify_db.py` と到着時刻監査で行います。
+
+2026年12月6日改正後の発着指定検索で通常214便を再確認しました。2026年12月29日から2027年1月3日は日祝ダイヤです。学期休み限定便の運行日は確認待ちです。
 
 当日の全便は `GET /api/timetable?dir=to_uni` で取得できます。`dir` と省略時の既定値は `/api/next_bus` と共通です。レスポンスにはJSTの `date`、`current_time`、`day_type`、方向情報と時刻順の `buses` が含まれます。登録済みの時刻表全体が空の場合は503（`code: schedule_empty`）、DBを利用できない場合は503（`code: schedule_unavailable`）、選択した方向・日種別だけが0件の場合は200と空の `buses` を返します。
 
@@ -66,7 +68,7 @@ Service Workerとオフラインキャッシュは現時点では使用しませ
 
 ## デプロイ
 
-`render.yaml` の既存Web Service設定をそのまま使用します。Renderでは `requirements.txt` のインストールと `init_db.py` をbuild時に実行し、Gunicornで `app:app` を起動します。Web専用のNode.jsビルドや追加サービスはありません。
+2026年12月31日確認時点のRender本番はmain連動で、依存関係をインストールして `gunicorn app:app` を起動し、コミット済みDBを読みます。`render.yaml` にはDBの再生成が含まれ、この構成と異なります。既存IDを維持するには同梱DBを使い、再生成を含む設定を適用しないでください。この開発ブランチではRender設定を変更していません。
 
 ## Monitor
 
