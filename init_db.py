@@ -81,8 +81,8 @@ def validate_schedule(schedule_data):
     return records
 
 
-def initialize_database(records):
-    with closing(sqlite3.connect(DB_PATH)) as conn, conn:
+def initialize_database(records, *, output=None):
+    with closing(sqlite3.connect(DB_PATH if output is None else output)) as conn, conn:
         conn.execute("DROP TABLE IF EXISTS bus_schedule")
         conn.execute(
             """
@@ -143,17 +143,31 @@ def migrate_arrival_times(db_path, records):
 def main():
     import argparse
 
-    parser = argparse.ArgumentParser(description="Build or migrate the schedule database")
-    parser.add_argument("--migrate-arrivals", action="store_true",
-                        help="Preserve existing rows/IDs; update only nullable arrival_time")
+    parser = argparse.ArgumentParser(description="Verify the bundled timetable by default")
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument("--migrate-arrivals", action="store_true",
+                         help="Preserve existing rows/IDs; update only nullable arrival_time")
+    actions.add_argument("--build-copy", type=Path, metavar="NEW_PATH",
+                         help="Build a separate disposable database with sequential IDs")
     args = parser.parse_args()
-    schedule_data = load_schedule()
-    records = validate_schedule(schedule_data)
+    if not args.migrate_arrivals and args.build_copy is None:
+        # Historical build commands call init_db.py without arguments.
+        # A missing release DB must also fail verification, never be rebuilt.
+        from verify_db import verify_database
+
+        count = verify_database(DB_PATH, SCHEDULE_PATH)
+        print(f"Verified {count} bus records; database unchanged.")
+        return
+    records = validate_schedule(load_schedule())
     if args.migrate_arrivals:
         migrate_arrival_times(DB_PATH, records)
+        print(f"Migrated {len(records)} arrival times in {DB_PATH.name}.")
     else:
-        initialize_database(records)
-    print(f"Initialized {DB_PATH.name} with {len(records)} bus records.")
+        if args.build_copy.resolve() == DB_PATH.resolve():
+            parser.error("the release database cannot be a copy target")
+        args.build_copy.touch(exist_ok=False)
+        initialize_database(records, output=args.build_copy)
+        print(f"Built a separate copy of {len(records)} records with new IDs.")
 
 
 if __name__ == "__main__":

@@ -38,7 +38,22 @@ jobs:
 
       - name: Check monitor resilience without external notifications
         if: github.ref != 'refs/heads/main'
-        run: python -m unittest discover -s tests -p test_monitor_resilience.py -v
+        run: |
+          python verify_db.py
+          python -m unittest discover -s tests -p test_monitor_resilience.py -v
+          python -m unittest discover -s tests -p test_preflight.py -v
+
+      - name: Diagnose official HTTPS once before live checks
+        id: connectivity
+        if: github.ref != 'refs/heads/main'
+        timeout-minutes: 2
+        run: |
+          result=0
+          python monitor/diagnose_official.py || result=$?
+          if [ "$result" = 2 ]; then
+            echo "tcp_timeout=true" >> "$GITHUB_OUTPUT"
+          fi
+          exit "$result"
 
       - name: Verify official monitor on development branch
         if: github.ref != 'refs/heads/main'
@@ -49,3 +64,26 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python monitor/run_automated_monitor.py
+
+    outputs:
+      tcp_timeout: ${{ steps.connectivity.outputs.tcp_timeout }}
+
+  compare-network:
+    needs: monitor
+    if: >-
+      failure() && github.event_name == 'workflow_dispatch' &&
+      github.ref != 'refs/heads/main' && needs.monitor.outputs.tcp_timeout == 'true'
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Compare the same verified GET from a Windows runner
+        timeout-minutes: 2
+        run: python monitor/diagnose_official.py
+      - name: Verify both monitors without notifications on a reachable runner
+        env:
+          PYTHONUTF8: "1"
+        run: python monitor/run_automated_monitor.py --dry-run
