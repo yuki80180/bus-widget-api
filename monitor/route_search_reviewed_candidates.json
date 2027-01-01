@@ -134,6 +134,110 @@
       "status": "confirmed",
       "source": "hokutetsu_busstop_timetable",
       "reviewed_note": "公式停留所時刻表で確認済み"
+    },
+    {
+      "route": "to_station",
+      "day_type": "weekday",
+      "type": "added",
+      "key": {
+        "time": "07:25",
+        "line_normalized": "49",
+        "stop": "B"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=a10cdb07fc525d68d7fe349ea52293b33f83684d212846d5fdd3829b51caef22; before=null; after={\"arrival_time\":\"08:15\",\"line\":\"(49) 泉野・金沢駅行\",\"stop\":\"B\",\"time\":\"07:25\"}; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_uni",
+      "day_type": "weekday",
+      "type": "removed",
+      "key": {
+        "time": "19:36",
+        "line_normalized": "33",
+        "stop": "C"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=797b53456f750f25426572727a3e73083516a84f5583e343870579d79b5df07a; before={\"arrival_time\":null,\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"19:36\"}; after=null; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_uni",
+      "day_type": "weekday",
+      "type": "added",
+      "key": {
+        "time": "19:46",
+        "line_normalized": "33",
+        "stop": "C"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=358372add21922768c4214d504a228ef8e09037534c0eb6caa2b8b877cd5f779; before=null; after={\"arrival_time\":\"20:13\",\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"19:46\"}; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_uni",
+      "day_type": "weekday",
+      "type": "removed",
+      "key": {
+        "time": "20:11",
+        "line_normalized": "33",
+        "stop": "C"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=bdaa58e8c50326a1d44820262d92c92cda2a2c75752ca175ffca3e4d0a373bcf; before={\"arrival_time\":null,\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"20:11\"}; after=null; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_uni",
+      "day_type": "weekday",
+      "type": "added",
+      "key": {
+        "time": "20:21",
+        "line_normalized": "33",
+        "stop": "C"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=588b1056b378940f4623478a109cdc234dd112aba02304866102ffed90818d85; before=null; after={\"arrival_time\":\"20:47\",\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"20:21\"}; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_uni",
+      "day_type": "weekday",
+      "type": "removed",
+      "key": {
+        "time": "21:26",
+        "line_normalized": "33",
+        "stop": "C"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=a8c007e4c85493d0cee604fc5841d2d96d560ad1e74618298b81c46ef91bc9e8; before={\"arrival_time\":null,\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"21:26\"}; after=null; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_uni",
+      "day_type": "weekday",
+      "type": "added",
+      "key": {
+        "time": "21:31",
+        "line_normalized": "33",
+        "stop": "C"
+      },
+      "status": "confirmed",
+      "source": "https://arj.hokutetsu.co.jp/timetable/pathway_timetable.php; diaseq=139,20261001",
+      "reviewed_note": "2026-10-12T15:34:38+09:00 Codex: user-authorized direct source-fact verification. proposal_id=77a9fea418f1c83b6520953867d3b6f027439ef7e3f9d4b628bd40f3ca46539f; before=null; after={\"arrival_time\":\"21:56\",\"line\":\"(33) 寺地・四十万行\",\"stop\":\"C\",\"time\":\"21:31\"}; ledger=monitor/generated/october-approval-preview-20261012-1528/review_ledger.json; independent14_route_fingerprint=de08d08756704834f442cbac0d134cfb4a8b4211823414046eb2a7e30d28e08c. Raw SHA-256/complete official scope verified individually. Independent added/removed facts; no same-operation pairing; preview only; no production approval."
+    },
+    {
+      "route": "to_station",
+      "day_type": "weekday",
+      "type": "added",
+      "key": {
+        "time": "07:18",
+        "line_normalized": "33",
+        "stop": "D"
+      },
+      "status": "needs_review",
+      "source": "hokutetsu_route_search_20261231",
+      "reviewed_note": "公式検索で07:18発・07:51着（33系統、D、学期休み期間のみ運行）を確認。運行日が特定できるまで通常平日に追加しない。"
     }
   ]
 }
